@@ -1,0 +1,6 @@
+id = "DropDrive.ManifestSync"
+name = "Manifest Sync Plugin"
+author = "capt-cucumbers"
+version = "1.0.0"
+module = "PlayniteManifestSyncPlugin.dll"
+icon = "resources/GameSyncIcon.png"
